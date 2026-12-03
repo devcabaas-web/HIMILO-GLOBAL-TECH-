@@ -1,0 +1,6 @@
+{
+  "name": "HIMILO AI DEVELOPMENT CENTER",
+  "description": "Private multi-agent AI software development, orchestration, sandbox testing, and Android build platform owned by DEV CABAAS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

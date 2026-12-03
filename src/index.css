@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-canvas: #040605;
+    --bg-charcoal: #0b0e0d;
+    --bg-charcoal-elevated: #111614;
+    --bg-glass: rgba(11, 15, 13, 0.82);
+    --border-hairline: rgba(255, 255, 255, 0.08);
+    --border-subtle: rgba(161, 171, 166, 0.16);
+    --text-primary: #f4f6f5;
+    --text-silver: #a1aba6;
+    --text-muted: #717b76;
+    --accent-emerald: #10b981;
+    --accent-emerald-bright: #34d399;
+    --font-display: 'Outfit', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Global bold geometric identity matching SUPPORT across headings, nav, controls, labels, tables */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  nav,
+  button,
+  label,
+  th,
+  summary,
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  input,
+  textarea,
+  select {
+    font-family: var(--font-body);
+    color: var(--text-primary);
+  }
+
+  select option,
+  select optgroup {
+    background-color: #0b0e0d;
+    color: #f4f6f5;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  *:focus-visible {
+    outline: 2px solid rgba(16, 185, 129, 0.8);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Premium dark glassmorphism surfaces (Deep Black -> Dark Charcoal with subtle emerald-tinted sheen) */
+.himilo-surface {
+  background: linear-gradient(
+    180deg,
+    rgba(20, 27, 24, 0.88) 0%,
+    rgba(10, 14, 12, 0.95) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    0 18px 40px -24px rgba(0, 0, 0, 0.9);
+}
+
+.himilo-glass {
+  background: rgba(9, 13, 11, 0.84);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.himilo-emerald-gradient {
+  background: linear-gradient(
+    135deg,
+    rgba(16, 185, 129, 0.16) 0%,
+    rgba(16, 185, 129, 0.03) 60%,
+    transparent 100%
+  );
+}
+
+/* Ambient architectural deep-black canvas glow (sparingly applied) */
+.himilo-canvas-glow {
+  background-image: radial-gradient(
+    ellipse 70% 45% at 50% -12%,
+    rgba(16, 185, 129, 0.11) 0%,
+    rgba(16, 185, 129, 0.025) 48%,
+    transparent 75%
+  );
+}
+
+/* Custom sleek dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 171, 166, 0.24);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.5);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
